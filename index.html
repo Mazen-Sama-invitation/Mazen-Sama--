@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="utf-8">
+  <title>دعوة خطوبة مازن وسما</title>
+  <meta name="claude:search"
+    content="دعوة خطوبة إلكترونية لمازن وسما بتصميم مظروف بيج بختم شمع وردي. بعد فتح الختم تظهر صفحات متتابعة بإطار ورود، فيها البسملة والأسماء وصورتان والعائلتان وتفاصيل الحفل مع عد تنازلي وزر الموقع.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --bg: #efe6d8;
+      --ink: #6b5a43;
+      --soft: #a8957a;
+      --rose: #b5776c;
+      box-sizing: border-box;
+      padding-top: env(safe-area-inset-top, 0px);
+      padding-bottom: env(safe-area-inset-bottom, 0px)
+    }
+
+    @media (prefers-color-scheme:dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #efe6d8;
+        --ink: #6b5a43
+      }
+    }
+
+    :root[data-theme="dark"] {
+      --bg: #efe6d8;
+      --ink: #6b5a43
+    }
+
+    html,
+    body {
+      height: 100%;
+      margin: 0;
+      background: var(--bg);
+      overflow: hidden
+    }
+
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Amiri", "Noto Naskh Arabic", Tahoma, serif;
+      color: var(--ink)
+    }
+
+    .stage {
+      position: relative;
+      height: 100%;
+      width: min(100vw, calc(100vh*.5625));
+      container-type: size;
+      perspective: 1400px;
+      overflow: hidden;
+      background: var(--bg)
+    }
+
+    .stage::before {
+      content: "";
+      position: absolute;
+      inset: 3cqw;
+      border: 1.5px solid var(--soft);
+      border-radius: 6px;
+      pointer-events: none;
+      z-index: 1;
+      box-shadow: inset 0 0 0 5px var(--bg), inset 0 0 0 6px #a8957a77
+    }
+
+    .fl {
+      position: absolute;
+      pointer-events: none;
+      z-index: 1
+    }
+
+    .c {
+      width: 36cqw;
+      height: 36cqw
+    }
+
+    .tl {
+      top: 0;
+      left: 0
+    }
+
+    .tr {
+      top: 0;
+      right: 0;
+      transform: scaleX(-1)
+    }
+
+    .bl {
+      bottom: 0;
+      left: 0;
+      transform: scaleY(-1)
+    }
+
+    .br {
+      bottom: 0;
+      right: 0;
+      transform: scale(-1, -1)
+    }
+
+    .sd {
+      width: 11cqw;
+      height: 26cqw;
+      top: 50%;
+      margin-top: -13cqw
+    }
+
+    .sl {
+      left: 0
+    }
+
+    .sr {
+      right: 0;
+      transform: scaleX(-1)
+    }
+
+    .pg {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2cqh;
+      text-align: center;
+      padding: 0 15cqw;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 1.2s, visibility 1.2s
+    }
+
+    .pg.on {
+      opacity: 1;
+      visibility: visible
+    }
+
+    .fx {
+      font-family: "Aref Ruqaa", "Amiri", serif
+    }
+
+    .t1 {
+      font-size: 8cqw;
+      line-height: 1.7
+    }
+
+    .t2 {
+      font-size: 5.6cqw;
+      line-height: 1.8
+    }
+
+    .big {
+      font-size: 13cqw;
+      line-height: 1.3
+    }
+
+    .sm {
+      font-size: 4cqw;
+      color: var(--soft)
+    }
+
+    .ph {
+      width: 46cqw;
+      height: 44cqw;
+      object-fit: cover;
+      border-radius: 50% 50% 14px 14px/38% 38% 14px 14px;
+      border: 3px solid #fff;
+      box-shadow: 0 6px 18px #0002
+    }
+
+    .cd {
+      display: flex;
+      gap: 2cqw
+    }
+
+    .cd div {
+      width: 13.5cqw;
+      padding: 1.6cqw 0;
+      border: 1px solid var(--soft);
+      border-radius: 10px;
+      background: #fff6;
+      font-size: 3.1cqw;
+      color: var(--soft)
+    }
+
+    .cd b {
+      display: block;
+      font-size: 6.2cqw;
+      line-height: 1.3;
+      color: var(--ink)
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 2cqw 7cqw;
+      border-radius: 30px;
+      background: var(--rose);
+      color: #fff;
+      text-decoration: none;
+      font-size: 4.6cqw;
+      box-shadow: 0 4px 12px #0003
+    }
+
+    .door {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 50%;
+      background-size: 100% 100%;
+      backface-visibility: hidden;
+      direction: ltr;
+      z-index: 5;
+      transition: transform 2s cubic-bezier(.6, .05, .3, 1), opacity .6s ease 1.6s
+    }
+
+    .l {
+      left: 0;
+      background-image: url(assets/door-left.jpg);
+      transform-origin: left center
+    }
+
+    .r {
+      right: 0;
+      background-image: url(assets/door-right.jpg);
+      transform-origin: right center
+    }
+
+    .open .l {
+      transform: rotateY(-110deg);
+      opacity: 0
+    }
+
+    .open .r {
+      transform: rotateY(110deg);
+      opacity: 0
+    }
+
+    .open .door {
+      pointer-events: none
+    }
+
+    .tap {
+      position: absolute;
+      z-index: 6;
+      left: 49.3%;
+      top: 56.6%;
+      width: 30%;
+      aspect-ratio: 1;
+      transform: translate(-50%, -50%);
+      border: none;
+      background: none;
+      border-radius: 50%;
+      cursor: pointer;
+      padding: 0;
+      transition: opacity .4s
+    }
+
+    .tap::before,
+    .tap::after {
+      content: "";
+      position: absolute;
+      inset: 8%;
+      border-radius: 50%;
+      border: 2px solid #fff;
+      opacity: 0;
+      animation: ring 2.2s infinite
+    }
+
+    .tap::after {
+      animation-delay: 1.1s
+    }
+
+    @keyframes ring {
+      0% {
+        transform: scale(.7);
+        opacity: .9
+      }
+
+      100% {
+        transform: scale(1.5);
+        opacity: 0
+      }
+    }
+
+    .msg {
+      position: absolute;
+      z-index: 6;
+      left: 0;
+      right: 0;
+      top: 70%;
+      text-align: center;
+      color: #fff;
+      font-size: 4.6cqw;
+      text-shadow: 0 1px 6px #0006;
+      pointer-events: none;
+      transition: opacity .4s
+    }
+
+    .open .tap,
+    .open .msg {
+      opacity: 0;
+      pointer-events: none
+    }
+  </style>
+</head>
+
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="rose" viewBox="-20 -20 40 40">
+        <circle r="18" fill="#ecc6bd" />
+        <circle r="13" fill="#dfa89c" />
+        <circle r="8" fill="#ecc6bd" />
+        <path d="M-8 0a8 8 0 0 1 16 0M-4.5 1a4.5 4.5 0 0 1 9 0M-12 3a12 12 0 0 0 24 0" stroke="#b5776c" fill="none"
+          stroke-width="1.2" />
+      </symbol>
+      <symbol id="leaf" viewBox="0 0 20 10">
+        <path d="M0 5Q10-3 20 5Q10 13 0 5Z" fill="#9aa57d" />
+        <path d="M1 5H19" stroke="#7d8862" stroke-width=".6" />
+      </symbol>
+      <symbol id="corner" viewBox="0 0 200 200">
+        <g fill="none" stroke="#8f9a72" stroke-width="2.4" stroke-linecap="round">
+          <path d="M0 72C40 72 62 42 82 0" />
+          <path d="M72 28C100 42 132 32 164 0" />
+          <path d="M22 84C34 112 28 142 0 172" />
+          <path d="M34 44C70 92 112 100 150 78" />
+        </g>
+        <use href="#leaf" x="46" y="52" width="26" height="13" transform="rotate(-50 59 58)" />
+        <use href="#leaf" x="110" y="40" width="26" height="13" transform="rotate(20 123 46)" />
+        <use href="#leaf" x="20" y="120" width="24" height="12" transform="rotate(70 32 126)" />
+        <use href="#leaf" x="118" y="82" width="26" height="13" transform="rotate(-10 131 88)" />
+        <use href="#leaf" x="72" y="14" width="22" height="11" transform="rotate(-80 83 20)" />
+        <use href="#leaf" x="148" y="14" width="22" height="11" transform="rotate(-30 159 20)" />
+        <use href="#rose" x="8" y="8" width="68" height="68" />
+        <use href="#rose" x="92" y="6" width="42" height="42" />
+        <use href="#rose" x="4" y="100" width="44" height="44" />
+        <use href="#rose" x="58" y="66" width="34" height="34" />
+        <use href="#rose" x="140" y="62" width="28" height="28" />
+        <g fill="#f6e7df" stroke="#d9a79d" stroke-width="1">
+          <circle cx="150" cy="14" r="5" />
+          <circle cx="14" cy="160" r="5" />
+          <circle cx="100" cy="98" r="4" />
+          <circle cx="176" cy="30" r="4" />
+        </g>
+      </symbol>
+      <symbol id="side" viewBox="0 0 60 120">
+        <path d="M0 0C30 30 30 90 0 120" fill="none" stroke="#8f9a72" stroke-width="2.2" />
+        <use href="#leaf" x="14" y="22" width="22" height="11" transform="rotate(50 25 27)" />
+        <use href="#leaf" x="14" y="86" width="22" height="11" transform="rotate(-50 25 91)" />
+        <use href="#rose" x="-6" y="40" width="44" height="44" />
+        <circle cx="26" cy="22" r="4" fill="#f6e7df" stroke="#d9a79d" />
+        <circle cx="26" cy="98" r="4" fill="#f6e7df" stroke="#d9a79d" />
+      </symbol>
+    </defs>
+  </svg>
+  <div class="stage" id="st">
+    <svg class="fl c tl">
+      <use href="#corner" />
+    </svg><svg class="fl c tr">
+      <use href="#corner" />
+    </svg><svg class="fl c bl">
+      <use href="#corner" />
+    </svg><svg class="fl c br">
+      <use href="#corner" />
+    </svg>
+    <svg class="fl sd sl">
+      <use href="#side" />
+    </svg><svg class="fl sd sr">
+      <use href="#side" />
+    </svg>
+    <div class="pg" id="p1">
+      <div class="fx t1" style="font-size:10cqw">بسم الله الرحمن الرحيم</div>
+    </div>
+    <div class="pg" id="p2">
+      <div class="fx big">مازن وسما</div>
+      <img class="ph" alt="" src="assets/photo-1.jpg"><img class="ph" alt="" src="assets/photo-2.jpg">
+      <div class="sm">٧ يناير ٢٠٢٧</div>
+    </div>
+    <div class="pg" id="p3">
+      <div class="t2">بكل معاني الحب والود<br>تتشرف عائلة المهندس</div>
+      <div class="fx t1">هشام جماز</div>
+      <div class="fx t1">و</div>
+      <div class="t2">عائلة الأستاذ</div>
+      <div class="fx t1">سلامه مطر</div>
+    </div>
+    <div class="pg" id="p4">
+      <div class="t2">بدعوتكم لحضور<br>حفل خطبة نجليهما</div>
+      <div class="fx big">مازن وسما</div>
+    </div>
+    <div class="pg" id="p5">
+      <div class="t2">وذلك بمشيئة الله تعالى</div>
+      <div class="fx t1" style="font-size:6.6cqw">يوم الخميس ٧ يناير ٢٠٢٧<br>الساعة ٦:٠٠ مساءً</div>
+      <div class="cd" id="cd"></div>
+      <div class="fx t1" style="font-size:7cqw">قاعة رويال - دار لامور</div>
+      <a class="btn" href="https://maps.app.goo.gl/v3GGb3BwQU5LxBSb7" target="_blank" rel="noopener">لوكيشن القاعة</a>
+    </div>
+    <div class="pg" id="p6">
+      <div class="fx t1" style="line-height:2">حكايتنا الصغيرة<br>كبرنا.. وكبرت معانا الأحلام ،والنهاردة بنبدأحكاية جديدة.<br>
+        <img src="assets/361101d4-d171-40c8-85ff-f095f9818d9e.webp" class="ph">
+      </div>
+    </div>
+    <div class="door l"></div>
+    <div class="door r"></div>
+    <div class="msg">اضغط على الختم</div>
+    <button class="tap" id="b" aria-label="فتح الدعوة"></button>
+  </div>
+  <audio id="song" loop preload="auto"></audio>
+  <script>
+    // مكان الأغنية: ضعي الملف في مجلد audio باسم song.mp3 (أو غيّري المسار هنا)
+    var SONG_SRC = "audio/song.mp3";
+    var pgs = [1, 2, 3, 4, 5, 6].map(function (i) { return document.getElementById("p" + i) }), cur = -1, timer, dur = [4500, 6500, 5500, 4500, 10000], LAST = 5;
+    function show(i) { if (i > LAST) return; cur = i; pgs.forEach(function (p, k) { p.classList.toggle("on", k === i) }); clearTimeout(timer); if (i < LAST) timer = setTimeout(function () { show(i + 1) }, dur[i]) }
+    document.getElementById("st").addEventListener("click", function (e) { if (document.body.classList.contains("open") && cur >= 0 && cur < LAST && !e.target.closest("a")) show(cur + 1) });
+    document.getElementById("b").onclick = function (e) {
+      e.stopPropagation(); document.body.classList.add("open");
+      var a = document.getElementById("song"); if (SONG_SRC) { a.src = SONG_SRC; var p = a.play(); if (p && p.catch) p.catch(function () { }) }
+      setTimeout(function () { show(0) }, 1700)
+    };
+    var T = new Date("2027-01-07T18:00:00+02:00").getTime();
+    function ar(n) { return String(n).replace(/\d/g, function (d) { return "٠١٢٣٤٥٦٧٨٩"[d] }) }
+    function tick() {
+      var s = Math.max(0, Math.floor((T - Date.now()) / 1000)), d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60), c = s % 60;
+      document.getElementById("cd").innerHTML = [[d, "يوم"], [h, "ساعة"], [m, "دقيقة"], [c, "ثانية"]].map(function (x) { return "<div><b>" + ar(x[0]) + "</b>" + x[1] + "</div>" }).join("")
+    }
+    tick(); setInterval(tick, 1000);
+  </script>
+</body>
+
+</html>
